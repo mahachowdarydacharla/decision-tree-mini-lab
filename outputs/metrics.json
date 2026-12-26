@@ -1,0 +1,26 @@
+{
+  "best_params": {
+    "max_depth": 4,
+    "min_samples_leaf": 1
+  },
+  "cv_macro_f1": 0.9708725261666439,
+  "test_accuracy": 0.9722222222222222,
+  "test_macro_f1": 0.9751724137931035,
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      0
+    ],
+    [
+      1,
+      14,
+      0
+    ],
+    [
+      0,
+      0,
+      9
+    ]
+  ]
+}

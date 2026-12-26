@@ -1,0 +1,38 @@
+Walkthrough reproduction: Gini classification tree
+Training accuracy: 0.9925
+Test accuracy: 0.9556
+Confusion matrix:
+ [[14  1  0]
+ [ 0 18  0]
+ [ 0  1 11]]
+              precision    recall  f1-score   support
+
+     class_0       1.00      0.93      0.97        15
+     class_1       0.90      1.00      0.95        18
+     class_2       1.00      0.92      0.96        12
+
+    accuracy                           0.96        45
+   macro avg       0.97      0.95      0.96        45
+weighted avg       0.96      0.96      0.96        45
+
+Tree rules:
+ |--- color_intensity <= 3.82
+|   |--- ash <= 3.00
+|   |   |--- od280/od315_of_diluted_wines <= 3.73
+|   |   |   |--- class: 1
+|   |   |--- od280/od315_of_diluted_wines >  3.73
+|   |   |   |--- class: 0
+|   |--- ash >  3.00
+|   |   |--- class: 0
+|--- color_intensity >  3.82
+|   |--- flavanoids <= 1.58
+|   |   |--- alcalinity_of_ash <= 17.65
+|   |   |   |--- class: 1
+|   |   |--- alcalinity_of_ash >  17.65
+|   |   |   |--- class: 2
+|   |--- flavanoids >  1.58
+|   |   |--- proline <= 724.50
+|   |   |   |--- class: 1
+|   |   |--- proline >  724.50
+|   |   |   |--- class: 0
+

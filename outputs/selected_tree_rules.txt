@@ -1,0 +1,16 @@
+|--- color_intensity <= 3.46
+|   |--- class: 1
+|--- color_intensity >  3.46
+|   |--- flavanoids <= 2.10
+|   |   |--- hue <= 0.97
+|   |   |   |--- flavanoids <= 1.58
+|   |   |   |   |--- class: 2
+|   |   |   |--- flavanoids >  1.58
+|   |   |   |   |--- class: 1
+|   |   |--- hue >  0.97
+|   |   |   |--- class: 1
+|   |--- flavanoids >  2.10
+|   |   |--- proline <= 706.50
+|   |   |   |--- class: 1
+|   |   |--- proline >  706.50
+|   |   |   |--- class: 0
